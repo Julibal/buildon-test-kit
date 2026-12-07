@@ -1,6 +1,6 @@
-"""Reads robot data saved from https://grip.buildonhq.org/camera/ and steps through it.
+"""Reads robot language saved from https://grip.buildonhq.org/camera/ and steps through it.
 
-  python3 examples/4_play_robot_data.py my_clip.json
+  python3 examples/4_play_robot_data.py robot-language.json
 """
 import json, sys, time
 

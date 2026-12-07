@@ -41,12 +41,12 @@ Your robot needs a two-finger gripper, and must report three things 30 to 250 ti
 
 The full guide is at https://grip.buildonhq.org/guide/
 
-## Use robot data from a video
+## Use robot language from a video
 
-Open https://grip.buildonhq.org/camera/ on a phone, film your hand picking something up, and save the robot data. Then:
+Open https://grip.buildonhq.org/camera/ on a phone, upload a video or film your hand, and save the robot language. Then:
 
 ```
-python3 examples/4_play_robot_data.py my_clip.json
+python3 examples/4_play_robot_data.py robot-language.json
 ```
 
 ## What is here
